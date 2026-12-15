@@ -5,6 +5,8 @@ Don't want to replay the game every time there's an update, but still curious to
 
 ## Quick link
 
+[The Processional of the Damned v1.7.1.2340 Hotfix after initial release](https://github.com/bloodpraxis/RT-Dialogue-Tracker/tree/v1.7.1.2340)
+
 [The Infinite Museion version v1.6.0.482](https://github.com/bloodpraxis/RT-Dialogue-Tracker/tree/v1.6.0.482)
 
 [Lex Imperialis update version v1.4.1.000 vs v1.4.1.299](https://github.com/bloodpraxis/RT-Dialogue-Tracker/compare/v1.4.1.000..v1.4.1.299) (26 days apart)
