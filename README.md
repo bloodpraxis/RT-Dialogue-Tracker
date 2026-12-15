@@ -5,6 +5,8 @@ Don't want to replay the game every time there's an update, but still curious to
 
 ## Quick link
 
+[Processional of the Damned Release vs Additional Endings for Stella](https://github.com/bloodpraxis/RT-Dialogue-Tracker/compare/v1.7.1.2340..v1.7.1.5?diff=split&w)
+
 [The Processional of the Damned v1.7.1.2340 Hotfix after initial release](https://github.com/bloodpraxis/RT-Dialogue-Tracker/tree/v1.7.1.2340)
 
 [The Infinite Museion version v1.6.0.482](https://github.com/bloodpraxis/RT-Dialogue-Tracker/tree/v1.6.0.482)
